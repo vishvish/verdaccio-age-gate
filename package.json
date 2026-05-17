@@ -1,0 +1,31 @@
+{
+  "name": "verdaccio-age-gate",
+  "version": "1.0.0",
+  "description": "Verdaccio middleware that blocks npm packages published less than N days ago, reducing supply-chain attack risk.",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "verdaccio",
+    "verdaccio-plugin",
+    "supply-chain",
+    "security",
+    "npm-registry"
+  ],
+  "author": "Vish Vishvanath",
+  "license": "MIT",
+  "peerDependencies": {
+    "verdaccio": ">=5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vishvish/verdaccio-age-gate.git"
+  }
+}
